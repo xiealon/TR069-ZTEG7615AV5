@@ -1,4 +1,10 @@
-# ZTE-G7615AV5-TR069
+# TR069-ZTEG7615AV5
+
+> **⚠ 这不是固件构建仓库，也不是可刷写固件仓库。**
+>
+> 本仓库只包含 ZTE G7615AV5 的 **TR-069 / CWMP（RMS）客户端包和文档**，不能单独编译或刷入设备。
+> 完整固件（内核、PON、Wi-Fi、sysupgrade 镜像）的构建仓库是 **[xiealon/ZTE-G7615AV5](https://github.com/xiealon/ZTE-G7615AV5)**。
+> 如需编译固件，请使用主仓库，并把本仓库 `package/zte/` 下的四个包复制到主仓库对应目录（或执行 `./install-into-openwrt.sh`）。
 
 ZTE G7615AV5（ZX279133 / ImmortalWrt 25.12）的 **TR-069 / CWMP（RMS）客户端** 与专用管理通道 LuCI 配置包。
 
